@@ -1,0 +1,18 @@
+COMO FUNCIONA
+
+- api/lead.js  = o "mensageiro" que envia os dados ao Telegram. Fica na Vercel (gratuito) e guarda o token em segredo.
+- public/index.html = a página. Pode ser hospedada em QUALQUER lugar.
+
+PASSO A PASSO
+
+1) No terminal, dentro desta pasta:  npm i -g vercel   e depois   vercel
+2) Cadastre as variáveis:
+   vercel env add TELEGRAM_BOT_TOKEN production   -> token NOVO do bot
+   vercel env add TELEGRAM_CHAT_ID production     -> -5524456845
+3) vercel --prod   -> a Vercel mostra o endereço, ex.: https://meu-projeto.vercel.app
+4) Abra public/index.html em um editor de texto, procure LEAD_URL e troque
+   https://SEU-PROJETO.vercel.app/api/lead  pelo seu endereço + /api/lead
+5) Suba a página onde quiser. Preencha a etapa 1 e confira o grupo do Telegram.
+
+- Gere um token novo no @BotFather (/revoke): o antigo foi colado em uma conversa.
+- O bot precisa estar no grupo.

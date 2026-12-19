@@ -1,0 +1,8 @@
+{
+  "name": "trafego-definitivo-lp",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "20.x"
+  }
+}
